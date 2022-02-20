@@ -7,7 +7,7 @@ Welcome to the AnzenWorker wiki!
 ![image](https://user-images.githubusercontent.com/40634644/154828815-98da5452-becc-4f4f-9ec2-8d2dece9545a.png)  
 
 ## タスク
-参照
+[タスク一覧](./タスク一覧)を参照
 
 ## 終了後
 ゲームが終了すると以下のようにリザルト画面が表示される。  
